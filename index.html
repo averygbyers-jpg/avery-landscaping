@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Avery's Landscaping | Professional Grounds Maintenance</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="container">
+      <div class="logo">
+        <svg class="logo-icon" viewBox="0 0 280 70" xmlns="http://www.w3.org/2000/svg">
+          <!-- Half A (left side sticking out) -->
+          <path d="M 5 60 L 20 15 L 35 60 M 10 40 L 30 40" stroke="#d4a574" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- L -->
+          <path d="M 35 15 L 35 60 L 60 60" stroke="#d4a574" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Text: andscaping -->
+          <text x="65" y="55" font-family="'Segoe UI', sans-serif" font-size="36" font-weight="bold" fill="#d4a574" letter-spacing="0.5">andscaping</text>
+        </svg>
+        <span class="logo-text">Avery's Landscaping</span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h1>Professional Landscaping for Properties That Matter</h1>
+      <p>Professional grounds care for estates, wineries, and properties throughout Montgomery County, Maryland. Founded and operated by an 18-year-old entrepreneur with over 8 years of hands-on experience.</p>
+      <a href="#contact" class="cta-button">Get a Quote</a>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="services">
+    <div class="container">
+      <h2>Our Services</h2>
+      <div class="services-grid">
+        <div class="service-card">
+          <h3>Property Maintenance</h3>
+          <p>Comprehensive grounds care designed for long-term relationships. From routine mowing to seasonal upkeep, we handle the details so you don't have to.</p>
+        </div>
+        <div class="service-card">
+          <h3>Specialized Mowing</h3>
+          <p>Experience with estates, vineyards, and large properties. We manage everything from standard lawns to unique terrain with precision and care.</p>
+        </div>
+        <div class="service-card">
+          <h3>Custom Solutions</h3>
+          <p>Every property is different. We work with you to create flexible service arrangements that fit your specific needs and goals.</p>
+        </div>
+      </div>
+      <p class="contact-for-quote">For specific pricing and service details, <a href="#contact">request a quote</a>.</p>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about">
+    <div class="container">
+      <h2>About Avery's Landscaping</h2>
+      <div class="about-content">
+        <p>
+          At just <span id="dynamic-age">18</span> years old, I'm running a professionally structured, insured LLC with over 8 years of hands-on landscaping experience. 
+          What started as a passion at age 11 has grown into a legitimate operation serving properties throughout Montgomery County, Maryland.
+        </p>
+        <p>
+          I'm committed to dependable service, professional standards, and long-term relationships with clients. Whether you need ongoing 
+          maintenance for a large estate or specialized care for unique property features, I bring experience, work ethic, and attention to 
+          detail to every project. This isn't a side gig—it's a real business, built on real results.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery Section -->
+  <section id="gallery" class="gallery">
+    <div class="container">
+      <h2>Gallery</h2>
+      <div class="gallery-grid">
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1500595046891-01f2e9b48c42?w=400&h=300&fit=crop" alt="Vineyard landscape">
+          <p>Rocklands Farm Winery - Vineyard Maintenance</p>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&h=300&fit=crop" alt="Vineyard rows">
+          <p>Professional Vineyard Care</p>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1559027615-cd2628902d4a?w=400&h=300&fit=crop" alt="Grounds maintenance">
+          <p>Grounds Maintenance</p>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&h=300&fit=crop" alt="Estate landscaping">
+          <p>Estate Property Care</p>
+        </div>
+      </div>
+      <p class="gallery-note">More photos coming soon. Do you have project photos you'd like to share? <a href="#contact">Let us know!</a></p>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section id="testimonials" class="testimonials">
+    <div class="container">
+      <h2>Client Testimonials</h2>
+      
+      <button class="testimonials-toggle" id="testimonialToggle">
+        <span class="toggle-text">View Testimonials</span>
+        <span class="toggle-icon">+</span>
+      </button>
+      
+      <div class="testimonials-container" id="testimonialsList">
+        <div class="testimonials-content">
+          <!-- Testimonials will appear here -->
+          <p class="no-testimonials">Be the first to share your experience! Click the button below.</p>
+        </div>
+      </div>
+
+      <button class="add-testimonial-btn" id="addTestimonialBtn">
+        <span class="plus-icon">+</span> Share Your Experience
+      </button>
+    </div>
+  </section>
+
+  <!-- Testimonial Submission Modal -->
+  <div id="testimonialModal" class="modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h2>Share Your Experience</h2>
+        <button class="modal-close" id="closeModal">&times;</button>
+      </div>
+      
+      <form id="testimonialForm" class="testimonial-form">
+        <div class="form-group">
+          <label for="testName">Your Name *</label>
+          <input type="text" id="testName" name="name" required>
+        </div>
+
+        <div class="form-group">
+          <label for="testEmail">Email Address *</label>
+          <input type="email" id="testEmail" name="email" required>
+        </div>
+
+        <div class="form-group">
+          <label for="testPhone">Phone Number *</label>
+          <input type="tel" id="testPhone" name="phone" placeholder="(240) 000-0000" required>
+        </div>
+
+        <div class="form-group">
+          <label for="testRating">Rating *</label>
+          <div class="star-rating">
+            <input type="hidden" id="testRating" name="rating" value="0" required>
+            <span class="star" data-value="1">★</span>
+            <span class="star" data-value="2">★</span>
+            <span class="star" data-value="3">★</span>
+            <span class="star" data-value="4">★</span>
+            <span class="star" data-value="5">★</span>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="testMessage">Your Testimonial *</label>
+          <textarea id="testMessage" name="message" rows="5" placeholder="Tell us about your experience..." required></textarea>
+        </div>
+
+        <div class="form-group">
+          <label for="testPhoto">Upload Photo (Optional)</label>
+          <input type="file" id="testPhoto" name="photo" accept="image/*">
+          <p class="photo-note">After verification, we'll add your photo to your testimonial.</p>
+        </div>
+
+        <div class="verification-note">
+          <p><strong>Verification Required:</strong> We verify all customers before publishing testimonials. This helps maintain trust and authenticity.</p>
+        </div>
+
+        <button type="submit" class="submit-button">Submit Testimonial</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <div class="container">
+      <h2>Contact Us</h2>
+      <div class="contact-content">
+        <div class="contact-info">
+          <h3>Let's Talk</h3>
+          <p class="contact-subtext">Have questions or ready to get your property maintained? Reach out directly.</p>
+          
+          <div class="contact-method">
+            <div class="contact-label">Phone</div>
+            <a href="tel:+12407825632" class="contact-phone">(240) 782-5632</a>
+            <p class="contact-note">Call or text anytime</p>
+          </div>
+
+          <div class="contact-method">
+            <div class="contact-label">Instagram</div>
+            <a href="https://instagram.com/Avery.lawncare" target="_blank" class="contact-instagram">
+              <svg class="instagram-icon-small" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="instaGradientSmall" x1="0%" y1="100%" x2="100%" y2="0%">
+                    <stop offset="0%" style="stop-color:#feda75;stop-opacity:1" />
+                    <stop offset="20%" style="stop-color:#fa7e1e;stop-opacity:1" />
+                    <stop offset="50%" style="stop-color:#d92e7f;stop-opacity:1" />
+                    <stop offset="75%" style="stop-color:#9b36b7;stop-opacity:1" />
+                    <stop offset="100%" style="stop-color:#515bd4;stop-opacity:1" />
+                  </linearGradient>
+                  <filter id="shadowSmall" x="-50%" y="-50%" width="200%" height="200%">
+                    <feDropShadow dx="0" dy="0" stdDeviation="1" flood-opacity="0.2"/>
+                  </filter>
+                </defs>
+                <!-- Background rounded square -->
+                <rect x="2" y="2" width="20" height="20" rx="5" fill="url(#instaGradientSmall)" filter="url(#shadowSmall)"/>
+                <!-- Inner square frame -->
+                <rect x="5.5" y="5.5" width="13" height="13" rx="2.5" fill="none" stroke="white" stroke-width="1.3" stroke-linejoin="round"/>
+                <!-- Camera circle -->
+                <circle cx="12" cy="12" r="3" fill="none" stroke="white" stroke-width="1.2"/>
+                <!-- Center dot -->
+                <circle cx="12" cy="12" r="1" fill="white"/>
+                <!-- Top right flash indicator -->
+                <circle cx="17.5" cy="6.5" r="0.9" fill="white"/>
+              </svg>
+              @Avery.lawncare
+            </a>
+          </div>
+
+          <p class="service-area-contact">Serving Montgomery County, Maryland</p>
+        </div>
+        
+        <form class="contact-form" id="contactForm">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" required>
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" placeholder="(240) 000-0000" required>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell us about your landscaping needs..." required></textarea>
+          </div>
+          <button type="submit" class="submit-button">Send Message</button>
+          <p class="form-note">We'll text you back shortly!</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content-top">
+        <div class="footer-logo">
+          <svg class="logo-icon-footer" viewBox="0 0 280 70" xmlns="http://www.w3.org/2000/svg">
+            <!-- Half A (left side sticking out) -->
+            <path d="M 5 60 L 20 15 L 35 60 M 10 40 L 30 40" stroke="#d4a574" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+            <!-- L -->
+            <path d="M 35 15 L 35 60 L 60 60" stroke="#d4a574" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+            <!-- Text: andscaping -->
+            <text x="65" y="55" font-family="'Segoe UI', sans-serif" font-size="36" font-weight="bold" fill="#d4a574" letter-spacing="0.5">andscaping</text>
+          </svg>
+        </div>
+      </div>
+      <div class="footer-content-middle">
+      <p>&copy; 2026 Avery's Landscaping LLC. All rights reserved.</p>
+      <p class="footer-credentials">8+ Years of Experience | Fully Insured | Licensed in Maryland</p>
+      <p class="service-area">Serving Montgomery County, Maryland</p>
+      <p class="social-footer">
+        <a href="https://instagram.com/Avery.lawncare" target="_blank" class="footer-instagram">
+          <svg class="instagram-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="instaGradient" x1="0%" y1="100%" x2="100%" y2="0%">
+                <stop offset="0%" style="stop-color:#feda75;stop-opacity:1" />
+                <stop offset="20%" style="stop-color:#fa7e1e;stop-opacity:1" />
+                <stop offset="50%" style="stop-color:#d92e7f;stop-opacity:1" />
+                <stop offset="75%" style="stop-color:#9b36b7;stop-opacity:1" />
+                <stop offset="100%" style="stop-color:#515bd4;stop-opacity:1" />
+              </linearGradient>
+              <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%">
+                <feDropShadow dx="0" dy="0" stdDeviation="1" flood-opacity="0.2"/>
+              </filter>
+            </defs>
+            <!-- Background rounded square -->
+            <rect x="2" y="2" width="20" height="20" rx="5" fill="url(#instaGradient)" filter="url(#shadow)"/>
+            <!-- Inner square frame -->
+            <rect x="5.5" y="5.5" width="13" height="13" rx="2.5" fill="none" stroke="white" stroke-width="1.3" stroke-linejoin="round"/>
+            <!-- Camera circle -->
+            <circle cx="12" cy="12" r="3" fill="none" stroke="white" stroke-width="1.2"/>
+            <!-- Center dot -->
+            <circle cx="12" cy="12" r="1" fill="white"/>
+            <!-- Top right flash indicator -->
+            <circle cx="17.5" cy="6.5" r="0.9" fill="white"/>
+          </svg>
+          Instagram
+        </a>
+      </p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
